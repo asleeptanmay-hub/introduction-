@@ -1,2 +1,0 @@
-# introduction-
-day one
